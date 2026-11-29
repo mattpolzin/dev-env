@@ -20,7 +20,7 @@ in
 
   config =
     {
-      networking = lib.optionalAttrs pkgs.stdenv.isLinux {
+      networking = lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
         firewall = lib.optionalAttrs cfg.enable {
           allowedTCPPorts = [
             8008
@@ -40,7 +40,7 @@ in
         };
       };
 
-      environment.systemPackages = lib.optionals (pkgs.stdenv.isLinux && cfg.enable) [
+      environment.systemPackages = lib.optionals (pkgs.stdenv.hostPlatform.isLinux && cfg.enable) [
         pkgs.google-chrome
       ];
     }

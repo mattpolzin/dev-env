@@ -2,7 +2,6 @@
   lib,
   pkgs,
   config,
-  system,
   ...
 }:
 let
@@ -30,7 +29,7 @@ let
         fmt = "tar.gz";
       };
     }
-    .${system} or (throw "Unsupported system: ${system}");
+    .${pkgs.stdenv.hostPlatform.system} or (throw "Unsupported system: ${pkgs.stdenv.hostPlatform.system}");
   postman = pkgs.postman;
   postman' = postman.overrideAttrs rec {
     version = "11.9.0";

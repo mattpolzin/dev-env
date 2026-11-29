@@ -20,7 +20,7 @@ in
   config = {
     assertions = [
       {
-        assertion = cfg.enable -> !pkgs.stdenv.isDarwin;
+        assertion = cfg.enable -> !pkgs.stdenv.hostPlatform.isDarwin;
         message = "kubernetes config only supports non-Darwin OSes";
       }
     ];

@@ -9,7 +9,7 @@ let
   commonDirectFileSources = (import ../../common-home-files.nix) // neovimApp.homeManagerConfigs;
   directFileSources =
     commonDirectFileSources
-    // lib.optionalAttrs pkgs.stdenv.isLinux (import ../../linux-home-files.nix);
+    // lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux (import ../../linux-home-files.nix);
 in
 {
   editorconfig = {
@@ -48,5 +48,5 @@ in
   # additional configs to manage:
   home.file = directFileSources;
 
-  targets = lib.optionalAttrs pkgs.stdenv.isDarwin { darwin.search = "DuckDuckGo"; };
+  targets = lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin { darwin.search = "DuckDuckGo"; };
 }

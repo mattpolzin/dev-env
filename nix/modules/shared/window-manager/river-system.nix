@@ -8,7 +8,7 @@
       };
     };
   };
-  programs.regreet = {
+  services.displayManager.regreet = {
     enable = true;
     package = pkgs.regreet;
     settings = {

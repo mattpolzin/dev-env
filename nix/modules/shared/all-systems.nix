@@ -5,10 +5,10 @@
   ...
 }:
 let
-  agenix = inputs.agenix.packages.${pkgs.system}.agenix;
-  idris2 = inputs.idris2-packageset.packages.${pkgs.system}.idris2;
-  idris2Lsp = inputs.idris2-packageset.packages.${pkgs.system}.idris2Lsp;
-  harmony = inputs.harmony.packages.${pkgs.system}.harmony;
+  agenix = inputs.agenix.packages.${pkgs.stdenv.hostPlatform.system}.agenix;
+  idris2 = inputs.idris2-packageset.packages.${pkgs.stdenv.hostPlatform.system}.idris2;
+  idris2Lsp = inputs.idris2-packageset.packages.${pkgs.stdenv.hostPlatform.system}.idris2Lsp;
+  harmony = inputs.harmony.packages.${pkgs.stdenv.hostPlatform.system}.harmony;
   iosevka = import ../../fonts/iosevka.nix { pkgs = pkgs-edge; };
 in
 {
@@ -23,7 +23,7 @@ in
   config = {
     nix.package = pkgs-edge.nixVersions.nix_2_35;
     nix.settings = {
-      experimental-features = "nix-command flakes";
+      experimental-features = ["nix-command" "flakes"];
     };
 
     fonts.packages = [

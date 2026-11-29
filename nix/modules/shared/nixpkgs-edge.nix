@@ -6,7 +6,7 @@ in
   patches ? [],
   patchCommits ? [], # [{ fork = "mattpolzin"; commit = "97dd352dc415e846fb278b773ff476bb38a80afb"; hash = ""; }]
   overlays ? [],
-system }:
+  system }:
 let
   nixpkgs = import nixpkgs-edge { inherit system; };
   commitPatches = map ({fork ? "nixos", commit, hash}: nixpkgs.fetchpatch2 {url = "https://github.com/${fork}/nixpkgs/commit/${commit}.patch"; inherit hash;}) patchCommits;
@@ -19,7 +19,8 @@ in
 { pkgs, ... }:
 let
   pkgs-edge = import nixpkgsEdgePatched {
-    inherit (pkgs) system config;
+    inherit (pkgs) config;
+    system = pkgs.stdenv.hostPlatform.system;
     overlays = overlays ++ extraNixpkgsEdgeOverlays;
   };
 in
