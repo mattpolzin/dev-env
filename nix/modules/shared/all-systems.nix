@@ -1,4 +1,5 @@
 {
+  config,
   pkgs,
   pkgs-edge,
   inputs,
@@ -24,6 +25,8 @@ in
     nix.package = pkgs-edge.nixVersions.nix_2_35;
     nix.settings = {
       experimental-features = ["nix-command" "flakes"];
+      auto-optimise-store = false;
+      trusted-users = [ "root" config.users.primary ];
     };
 
     fonts.packages = [
