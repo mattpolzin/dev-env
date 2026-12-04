@@ -22,7 +22,7 @@ in
   ];
 
   config = {
-    nix.package = pkgs-edge.nixVersions.nix_2_35;
+    nix.package = pkgs-edge.nixVersions.nix_2_36;
     nix.settings = {
       experimental-features = ["nix-command" "flakes"];
       auto-optimise-store = false;
