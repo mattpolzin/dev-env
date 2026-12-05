@@ -313,17 +313,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1796304634,
-        "narHash": "sha256-nF5gTThPMMwhua5cDCT5o38521QJTUR4UMp8lUKUuZE=",
+        "lastModified": 1796375703,
+        "narHash": "sha256-uv6ZnP3MAw6orPYnHYXQ3RaFIL2YZQCxmiZNTTO0WAk=",
         "owner": "idris-lang",
         "repo": "idris2",
-        "rev": "c99e4ade741e1568921f205461f0372a412c72f3",
+        "rev": "1a66c49a1e08cdd0b0a59adcc0921056de3cbfae",
         "type": "github"
       },
       "original": {
         "owner": "idris-lang",
         "repo": "idris2",
-        "rev": "c99e4ade741e1568921f205461f0372a412c72f3",
+        "rev": "1a66c49a1e08cdd0b0a59adcc0921056de3cbfae",
         "type": "github"
       }
     },
@@ -335,11 +335,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796349074,
-        "narHash": "sha256-YqwmZTmfEBagK7u+/rtuw3EdPrFcwBEtPvIznskSfmw=",
+        "lastModified": 1796434116,
+        "narHash": "sha256-3vsl4jgZHe0sCJCreKZyeNacn/bTWq+CeyckTUqjOos=",
         "owner": "mattpolzin",
         "repo": "nix-idris2-packages",
-        "rev": "53226f8821c89ca3389221dda117e0cd68b2c5cb",
+        "rev": "2ca3e6d3fc346d979d0ca0ce65fa91ab7c585380",
         "type": "github"
       },
       "original": {
@@ -452,11 +452,11 @@
     "idris2PackDbSrc": {
       "flake": false,
       "locked": {
-        "lastModified": 1796335760,
-        "narHash": "sha256-D1bGNFqO42SivM7zTLK4Wd+hNBH2eFfAxBIiJf9Ke2E=",
+        "lastModified": 1796385965,
+        "narHash": "sha256-snYPdsOJQpXWj2SQ6wHzMoKO5y4M1KCPlqKI5CN600I=",
         "owner": "stefan-hoeck",
         "repo": "idris2-pack-db",
-        "rev": "d10e6151a575f01a435d9ec141f29819e0a1de88",
+        "rev": "a6fcac84a3cf1b337ce4aa5ca7e3fcf328de0d66",
         "type": "github"
       },
       "original": {
@@ -596,11 +596,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796092271,
-        "narHash": "sha256-rL+LM0aPvpwlayCez0zAubzyTWYMXF7yGZdAS7H6qOk=",
+        "lastModified": 1796430948,
+        "narHash": "sha256-7LKTw3FoYA0U14TjZlLuYJ7/5+LLnn7IhmuuG05yooY=",
         "owner": "LnL7",
         "repo": "nix-darwin",
-        "rev": "79e0e2699ae38a02a723a8e845582281af79ba36",
+        "rev": "3e25052b70811deed83a9ac706827c04d653c9d0",
         "type": "github"
       },
       "original": {
