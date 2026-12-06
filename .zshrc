@@ -47,8 +47,15 @@ shlvl_prompt() {
   fi
 }
 
+term_prompt() {
+  if [[ $TERM == 'screen' ]]; then
+    echo "*"
+  fi
+}
+
 ncolors=$(tput colors)
 shlvl="\$(shlvl_prompt)"
+term="\$(term_prompt)"
 if [ -n "$ncolors" ] && [ $ncolors -ge 8 ]; then
   normal="$(tput sgr0)"
   red="$(tput setaf 1)"
@@ -64,9 +71,9 @@ if [ -n "$ncolors" ] && [ $ncolors -ge 8 ]; then
     fi
   }
 
-  PROMPT="%n:"'$(exit_status_prompt $?)'" %{${green}%}%~ %{${yellow}%}\${vcs_info_msg_0_}%{${normal}%}${shlvl}$ "
+  PROMPT="%n:"'$(exit_status_prompt $?)'" %{${green}%}%~ %{${yellow}%}\${vcs_info_msg_0_}%{${normal}%}${shlvl}${term}$ "
 else
-  PROMPT="%n: \$? %~ \${vcs_info_msg_0_}${shlvl}$ "
+  PROMPT="%n: \$? %~ \${vcs_info_msg_0_}${shlvl}${term}$ "
 fi
 
 # SSH agent for Linux

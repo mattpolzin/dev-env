@@ -35,8 +35,16 @@ shlvl_prompt() {
 }
 export -f shlvl_prompt
 
+term_prompt() {
+  if [[ $TERM == 'screen' ]]; then
+    echo "*"
+  fi
+}
+export -f term_prompt
+
 ncolors=$(tput colors)
 shlvl="\$(shlvl_prompt)"
+term="\$(term_prompt)"
 if [ -n "$ncolors" ] && [ $ncolors -ge 8 ]; then
   normal="$(tput sgr0)"
   red="$(tput setaf 1)"
@@ -53,8 +61,8 @@ if [ -n "$ncolors" ] && [ $ncolors -ge 8 ]; then
   }
   export -f exit_status_prompt
 
-  export PS1="\u:\[${red}\]"'$(exit_status_prompt $?)'" \[${green}\]\w \[${yellow}\]\$(parse_git_branch)\[${normal}\]${shlvl}$ "
+  export PS1="\u:\[${red}\]"'$(exit_status_prompt $?)'" \[${green}\]\w \[${yellow}\]\$(parse_git_branch)\[${normal}\]${shlvl}${term}$ "
 else
-  export PS1="\u: \$? \w \$(parse_git_branch)${shlvl}$ "
+  export PS1="\u: \$? \w \$(parse_git_branch)${shlvl}${term}$ "
 fi
 
