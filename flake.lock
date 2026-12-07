@@ -212,11 +212,11 @@
         "type-test-pkg": "type-test-pkg"
       },
       "locked": {
-        "lastModified": 1796655884,
-        "narHash": "sha256-MrlSRftptE+hURMfJcwYCsO+w7Vx+zj5IoONYVD/AmI=",
+        "lastModified": 1796657420,
+        "narHash": "sha256-il/jEwMSUGj4+SR/DS+SipF40V9KL5F3axNtXo3KnqE=",
         "owner": "mattpolzin",
         "repo": "harmony",
-        "rev": "4af056342664bf55b82bde789b0ec6f95310bd65",
+        "rev": "a088f233896c743d216046a4551ffb77254f3377",
         "type": "github"
       },
       "original": {
