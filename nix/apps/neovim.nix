@@ -104,12 +104,16 @@ let
         ts.gitignore
         ts.glimmer
         ts.go
+        ts.gomod
+        ts.gowork
         ts.haskell
         ts.helm
         ts.html
         ts.ini
         ts.javascript
+        ts.jq
         ts.json
+        ts.latex
         ts.lua
         ts.make
         ts.markdown
@@ -119,16 +123,20 @@ let
         # ts.norg_meta # <- provided by neorg-overlay
         ts.python
         ts.query
+        ts.regex
         ts.ruby
         ts.scheme
         ts.scss
         ts.sql
         ts.swift
         ts.tsx
+        ts.terraform
+        ts.toml
         ts.typescript
         ts.vim
         ts.vimdoc
         ts.yaml
+        ts.zsh
       ]))
       p.nvim-treesitter-context
 
