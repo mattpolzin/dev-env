@@ -18,6 +18,7 @@
 let
   gcloud = pkgs.google-cloud-sdk.withExtraComponents (with pkgs.google-cloud-sdk.components;
   [
+    docker-credential-gcr
     gke-gcloud-auth-plugin
   ]);
 in
