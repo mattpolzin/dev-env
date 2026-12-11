@@ -10,6 +10,7 @@ let
   idris2 = inputs.idris2-packageset.packages.${pkgs.stdenv.hostPlatform.system}.idris2;
   idris2Lsp = inputs.idris2-packageset.packages.${pkgs.stdenv.hostPlatform.system}.idris2Lsp;
   harmony = inputs.harmony.packages.${pkgs.stdenv.hostPlatform.system}.harmony;
+  neovimApp = import ../../apps/neovim.nix { pkgs = pkgs-edge; };
   iosevka = import ../../fonts/iosevka.nix { pkgs = pkgs-edge; };
 in
 {
@@ -22,6 +23,11 @@ in
   ];
 
   config = {
+    home-manager.useGlobalPkgs = true;
+    home-manager.extraSpecialArgs = {
+      inherit pkgs pkgs-edge neovimApp;
+    };
+
     nix.package = pkgs-edge.nixVersions.nix_2_36;
     nix.settings = {
       experimental-features = ["nix-command" "flakes"];

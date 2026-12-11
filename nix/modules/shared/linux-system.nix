@@ -27,9 +27,6 @@
   config,
   ...
 }:
-let
-  neovimApp = import ../../apps/neovim.nix { pkgs = pkgs-edge; };
-in
 {
   imports = [
     ./user-cfg.nix
@@ -39,11 +36,6 @@ in
     ./window-manager/river-system.nix
     ./programs/avahi.nix
   ];
-
-  home-manager.useGlobalPkgs = true;
-  home-manager.extraSpecialArgs = {
-    inherit pkgs pkgs-edge neovimApp;
-  };
 
   users.users.${config.users.primary} = {
     home = "/home/${config.users.primary}";

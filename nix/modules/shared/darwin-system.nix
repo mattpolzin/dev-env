@@ -22,25 +22,16 @@
 {
   hostName,
   pkgs,
-  pkgs-edge,
   system,
   inputs,
   config,
   ...
 }:
-let
-  neovimApp = import ../../apps/neovim.nix { pkgs = pkgs-edge; };
-in
 {
   imports = [
     ./user-cfg.nix
     ./all-systems.nix
   ];
-
-  home-manager.useGlobalPkgs = true;
-  home-manager.extraSpecialArgs = {
-    inherit pkgs pkgs-edge neovimApp;
-  };
 
   users.users.${config.users.primary} = {
     home = "/Users/${config.users.primary}";
