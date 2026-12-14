@@ -368,11 +368,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797125863,
-        "narHash": "sha256-zULvJnyS5a93CHQJ2Ywt7e+rJwXOpZm3VBo7nPkEUpM=",
+        "lastModified": 1797211470,
+        "narHash": "sha256-EanOJe1mEp5YPksVjPF5vhTMq6Dz8W6BhBUFsEKgDsI=",
         "owner": "mattpolzin",
         "repo": "nix-idris2-packages",
-        "rev": "3550301b47f1103aa095e5b147d059598643ae1c",
+        "rev": "57efd7a618700c00118ee53da02a4b2c5337c028",
         "type": "github"
       },
       "original": {
@@ -397,17 +397,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1796943067,
-        "narHash": "sha256-qRfzPUiUUTiEeYaeKcRlHNtto61BHpUs+YX1cvonvUM=",
+        "lastModified": 1797079051,
+        "narHash": "sha256-kOw3O8tF6vqZr0aLqECQmI2BvxXQgnky97kUMR8d8fk=",
         "owner": "idris-community",
         "repo": "idris2-lsp",
-        "rev": "3944b11f6f7caf7b2dc8112f6d7b2f3d49d8b95c",
+        "rev": "935bf4d89963a670f8fc8289019bbee4a3c85a39",
         "type": "github"
       },
       "original": {
         "owner": "idris-community",
         "repo": "idris2-lsp",
-        "rev": "3944b11f6f7caf7b2dc8112f6d7b2f3d49d8b95c",
+        "rev": "935bf4d89963a670f8fc8289019bbee4a3c85a39",
         "type": "github"
       }
     },
@@ -486,11 +486,11 @@
     "idris2PackDbSrc": {
       "flake": false,
       "locked": {
-        "lastModified": 1797079598,
-        "narHash": "sha256-m8jSnZq+TCOgUWcKCoJFPI052Wf1yMYrhq+nNuiWCJY=",
+        "lastModified": 1797156686,
+        "narHash": "sha256-nORr43zrs61W6SBHDyFq4v6ggSpPCqp+TO2CZHaECgE=",
         "owner": "stefan-hoeck",
         "repo": "idris2-pack-db",
-        "rev": "6a27df2a5a0383df0bba18eccf3171d2d83a1c11",
+        "rev": "11c37f0a9d59a7bfd09eaafd91e049e64fa7652f",
         "type": "github"
       },
       "original": {
@@ -651,11 +651,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796554698,
-        "narHash": "sha256-HD+gzu9E9NDrh3T5CaZiCwP5JRKhu3PpNLgGcw9EtDk=",
+        "lastModified": 1797180189,
+        "narHash": "sha256-hhm/mu8BU4J3NYffSz8I7B/NChaKE8M5kbU0f/xFMGY=",
         "owner": "Mic92",
         "repo": "nix-index-database",
-        "rev": "8b44a868d76dad6f757029e918541b3803a3539d",
+        "rev": "994c41041a6b4f1e58d01fe07f69a881553678e7",
         "type": "github"
       },
       "original": {
