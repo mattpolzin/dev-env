@@ -64,7 +64,8 @@ if vim.fn.executable('idris2') == 1 then
   require('lsp.idris').setup()
 end
 if vim.fn.executable('node') == 1 
-  and vim.fn.executable('tsserver') == 1
+  and (vim.fn.executable('tsserver') == 1
+    or vim.fn.executable('typescript-language-server') == 1)
   then
     require('lsp.node').setup()
 end
